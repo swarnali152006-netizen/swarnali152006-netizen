@@ -38,11 +38,16 @@ Learning, building and improving one step at a time! 🚀
 
 ## 📚 Currently Learning
 
-- Frontend Web Development
-- Data Structures and Algorithms
-- Problem Solving
-- Git and GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js" width="150" />
+  <img src="https://skillicons.dev/icons?i=git,github" width="100" />
+</p>
 
+- 🌐 Frontend Web Development
+- 🌳 Data Structures and Algorithms
+- 🧠 Problem Solving
+- 🐙 Git and GitHub
+-
 ---
 
 ## 📊 GitHub Statistics
