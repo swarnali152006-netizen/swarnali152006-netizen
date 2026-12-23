@@ -1,6 +1,6 @@
 ---
 <p align="center">
-  <img src="banner.png" width="100%" />
+  <img src="https://github.com/swarnali152006-netizen/swarnali152006-netizen/blob/main/WhatsApp%20Image%202026-12-23%20at%2020.01.32.jpeg" width="100%" />
 </p>
 
 ---
