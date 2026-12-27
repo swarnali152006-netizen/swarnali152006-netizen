@@ -64,7 +64,6 @@ Learning, building and improving one step at a time! 🚀
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=swarnali152006-netizen&theme=tokyonight" />
 </p>
-
 ## 🌐 Connect With Me
 
 <a href="[YOUR-LINKEDIN-URL](https://www.linkedin.com/in/swarnali-das-664849372?utm_source=share_via&utm_content=profile&utm_medium=member_android)">
