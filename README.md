@@ -62,9 +62,8 @@ Learning, building and improving one step at a time! 🚀
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=swarnali152006-netizen&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=swarnali152006-netizen&theme=tokyonight" />
 </p>
-
 ---
 
 ## 🌐 Connect With Me
