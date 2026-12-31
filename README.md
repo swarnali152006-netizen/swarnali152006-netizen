@@ -53,8 +53,7 @@ Learning, building and improving one step at a time! 🚀
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=swarnali152006-netizen&show_icons=true&theme=tokyonight" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swarnali152006-netizen&layout=compact&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.shion.dev/api?username=swarnali152006-netizen&show_icons=true&theme=tokyonight" />
 </p>
 
 ---
